@@ -1,0 +1,6 @@
+{
+  "name": "Ravindu",
+  "description": "Personal profile of Ravindu featuring a glowing neon frame, theme and font color switcher, background music and click sound effects, contact details with video and social links, and Mr Avoxx high-thinking chat bot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
